@@ -14,12 +14,4 @@ namespace Grav\Common\Media\Interfaces;
  */
 interface AudioMediaInterface extends MediaObjectInterface, MediaPlayerInterface
 {
-    /**
-     * Allows to set the controlsList behaviour
-     * Separate multiple values with a hyphen
-     *
-     * @param string $controlsList
-     * @return $this
-     */
-    public function controlsList($controlsList);
 }

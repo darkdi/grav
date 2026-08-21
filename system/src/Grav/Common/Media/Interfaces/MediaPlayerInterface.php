@@ -23,6 +23,15 @@ interface MediaPlayerInterface extends MediaObjectInterface
     public function controls($status = true);
 
     /**
+     * Allows to set the controlsList behaviour
+     * Separate multiple values with a hyphen
+     *
+     * @param string $controlsList
+     * @return $this
+     */
+    public function controlsList($controlsList);
+
+    /**
      * Allows to set the loop attribute
      *
      * @param bool $status

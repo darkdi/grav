@@ -34,6 +34,21 @@ trait MediaPlayerTrait
     }
 
     /**
+     * Allows to set the controlsList behaviour
+     * Separate multiple values with a hyphen
+     *
+     * @param string $controlsList
+     * @return $this
+     */
+    public function controlsList($controlsList)
+    {
+        $controlsList = str_replace('-', ' ', $controlsList);
+        $this->attributes['controlsList'] = $controlsList;
+
+        return $this;
+    }
+
+    /**
      * Allows to set the loop attribute
      *
      * @param bool $status
